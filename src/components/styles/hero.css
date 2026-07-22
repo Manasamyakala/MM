@@ -1,0 +1,885 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+    width:100%;
+    min-height:100vh;
+    background:#09090B;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+    padding:0 7%;
+    font-family:"Inter",sans-serif;
+}
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.hero-container{
+
+    width:100%;
+    max-width:1300px;
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+
+    align-items:center;
+
+    gap:60px;
+}
+
+/* ===========================
+   LEFT
+=========================== */
+
+.hero-left{
+
+    display:flex;
+    flex-direction:column;
+    align-items:flex-start;
+}
+
+/* ===========================
+   STATUS BADGE
+=========================== */
+
+.hero-badge{
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+    padding:8px 18px;
+
+    background:#111116;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:40px;
+
+    color:#b8b8c2;
+
+    font-size:.85rem;
+
+    margin-bottom:25px;
+}
+
+.dot{
+
+    width:8px;
+    height:8px;
+
+    border-radius:50%;
+
+    background:#8b5cf6;
+
+    animation:pulse 1.5s infinite;
+}
+
+/* ===========================
+   INTRO
+=========================== */
+
+.hero-intro{
+
+    color:#a1a1aa;
+
+    font-size:1rem;
+
+    margin-bottom:10px;
+}
+
+/* ===========================
+   NAME
+=========================== */
+
+.hero-title{
+
+    font-size:4.2rem;
+
+    line-height:1.05;
+
+    font-weight:800;
+
+    color:#ffffff;
+
+    margin-bottom:20px;
+}
+
+.hero-title span{
+
+    color:#8b5cf6;
+}
+
+/* ===========================
+   TYPEWRITER
+=========================== */
+
+.hero-role{
+
+    font-size:1.3rem;
+
+    font-weight:600;
+
+    color:#8b5cf6;
+
+    height:40px;
+
+    margin-bottom:22px;
+}
+
+/* ===========================
+   DESCRIPTION
+=========================== */
+
+.hero-description{
+
+    max-width:520px;
+
+    color:#9ca3af;
+
+    line-height:1.9;
+
+    font-size:1rem;
+
+    margin-bottom:35px;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:18px;
+}
+
+.primary-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:14px 24px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    background:#8b5cf6;
+
+    color:white;
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.primary-btn:hover{
+
+    transform:translateY(-3px);
+
+    background:#7c3aed;
+}
+
+.secondary-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:14px 24px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    background:#141418;
+
+    color:white;
+
+    transition:.3s;
+}
+
+.secondary-btn:hover{
+
+    border-color:#8b5cf6;
+
+    background:#1b1b22;
+}
+
+/* ===========================
+   RIGHT
+=========================== */
+
+.hero-right{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+}
+
+/* ===========================
+   ANIMATION
+=========================== */
+
+@keyframes pulse{
+
+0%{
+
+transform:scale(1);
+opacity:1;
+}
+
+50%{
+
+transform:scale(1.5);
+opacity:.4;
+}
+
+100%{
+
+transform:scale(1);
+opacity:1;
+}
+}
+
+/* ===========================
+   NETWORK
+=========================== */
+.network{
+
+    position:relative;
+
+    width:650px;
+    height:520px;
+}
+
+.network-svg{
+
+    width:100%;
+    height:100%;
+}
+
+.network-line{
+
+    stroke:#8b5cf6;
+
+    stroke-width:2;
+
+    opacity:.4;
+
+    fill:none;
+}
+/* ===========================
+   NODE
+=========================== */
+
+.network-node{
+
+    position:absolute;
+
+    transform:translate(-50%,-50%);
+
+    z-index:10;
+}
+
+.node-circle{
+
+    width:58px;
+    height:58px;
+
+    border-radius:50%;
+
+    background:#111116;
+
+    border:2px solid var(--node-color);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:var(--node-color);
+
+    font-size:26px;
+
+    transition:.35s;
+
+    cursor:pointer;
+}
+
+.node-circle:hover{
+
+    transform:scale(1.15);
+}
+
+.node-glow{
+
+    position:absolute;
+
+    inset:-8px;
+
+    border-radius:50%;
+
+    background:var(--node-color);
+
+    opacity:.18;
+
+    filter:blur(18px);
+
+    animation:pulseGlow 2.5s infinite;
+}
+
+@keyframes pulseGlow{
+
+    0%{
+
+        transform:scale(.9);
+
+        opacity:.15;
+    }
+
+    50%{
+
+        transform:scale(1.4);
+
+        opacity:.45;
+    }
+
+    100%{
+
+        transform:scale(.9);
+
+        opacity:.15;
+    }
+
+}
+
+/* ===========================
+   CENTER ETHEREUM
+=========================== */
+
+.center-node{
+
+    width:90px;
+    height:90px;
+
+    border-radius:50%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#111116;
+
+    border:2px solid rgba(139,92,246,.4);
+
+    box-shadow:
+    0 0 30px rgba(139,92,246,.25);
+
+    position:absolute;
+
+    z-index:5;
+}
+
+.center-node svg{
+
+    font-size:42px;
+
+    color:#8b5cf6;
+}
+
+/* ===========================
+   OUTER NODES
+=========================== */
+
+.node{
+
+    position:absolute;
+
+    width:62px;
+    height:62px;
+
+    border-radius:18px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:#111116;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:
+
+    0 8px 25px rgba(0,0,0,.35);
+
+    transform:translate(-50%,-50%);
+
+    transition:.35s;
+}
+
+.node:hover{
+
+    transform:
+    translate(-50%,-50%)
+    scale(1.15);
+
+    box-shadow:
+
+    0 15px 35px rgba(139,92,246,.28);
+}
+
+.node svg{
+
+    font-size:28px;
+}
+
+/* ===========================
+   ICON COLORS
+=========================== */
+
+.metamask svg{
+
+    color:#F6851B;
+}
+
+.react svg{
+
+    color:#61DAFB;
+}
+
+.spring svg{
+
+    color:#6DB33F;
+}
+
+.docker svg{
+
+    color:#2496ED;
+}
+
+.mongo svg{
+
+    color:#13AA52;
+}
+
+.java svg{
+
+    color:#F89820;
+}
+
+.solidity svg{
+
+    color:#C8C8C8;
+}
+
+.nodejs svg{
+
+    color:#3C873A;
+}
+
+/* ===========================
+   ORBIT RINGS
+=========================== */
+
+.orbit-ring{
+
+    position:absolute;
+
+    width:270px;
+    height:270px;
+
+    border-radius:50%;
+
+    border:1px dashed rgba(139,92,246,.15);
+}
+
+.orbit-ring.second{
+
+    width:360px;
+    height:360px;
+
+    border-color:rgba(59,130,246,.12);
+}
+
+/* ===========================
+   GLOW
+=========================== */
+
+.network::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:220px;
+    height:220px;
+
+    border-radius:50%;
+
+    background:rgba(139,92,246,.18);
+
+    filter:blur(80px);
+
+    z-index:0;
+}
+
+/* ===========================
+   ANIMATIONS
+=========================== */
+
+@keyframes flow{
+
+    from{
+
+        stroke-dashoffset:0;
+    }
+
+    to{
+
+        stroke-dashoffset:120;
+    }
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width:1100px){
+
+.hero-container{
+
+    grid-template-columns:1fr;
+
+    gap:70px;
+
+    text-align:center;
+}
+
+.hero-left{
+
+    align-items:center;
+}
+
+.hero-description{
+
+    max-width:650px;
+}
+
+.hero-buttons{
+
+    justify-content:center;
+}
+
+.hero-right{
+
+    margin-top:20px;
+}
+
+}
+
+@media (max-width:768px){
+
+.hero{
+
+    padding:90px 25px;
+}
+
+.hero-title{
+
+    font-size:3rem;
+}
+
+.hero-role{
+
+    font-size:1.05rem;
+}
+
+.hero-description{
+
+    font-size:.95rem;
+
+    line-height:1.8;
+}
+
+.hero-buttons{
+
+    flex-direction:column;
+
+    width:100%;
+}
+
+.primary-btn,
+.secondary-btn{
+
+    width:220px;
+
+    justify-content:center;
+}
+
+.network{
+
+    width:340px;
+    height:340px;
+}
+
+.center-node{
+
+    width:70px;
+    height:70px;
+}
+
+.center-node svg{
+
+    font-size:32px;
+}
+
+.node{
+
+    width:48px;
+    height:48px;
+}
+
+.node svg{
+
+    font-size:22px;
+}
+
+.orbit-ring{
+
+    width:210px;
+    height:210px;
+}
+
+.orbit-ring.second{
+
+    width:290px;
+    height:290px;
+}
+
+}
+
+@media (max-width:480px){
+
+.hero-title{
+
+    font-size:2.4rem;
+}
+
+.hero-description{
+
+    max-width:100%;
+}
+
+.network{
+
+    width:280px;
+    height:280px;
+}
+
+.center-node{
+
+    width:60px;
+    height:60px;
+}
+
+.center-node svg{
+
+    font-size:28px;
+}
+
+.node{
+
+    width:42px;
+    height:42px;
+}
+
+.node svg{
+
+    font-size:18px;
+}
+
+.orbit-ring{
+
+    width:170px;
+    height:170px;
+}
+
+.orbit-ring.second{
+
+    width:240px;
+    height:240px;
+}
+
+}
+
+/* ===========================
+   HOVER EFFECTS
+=========================== */
+
+.center-node{
+
+    transition:.35s;
+}
+
+.center-node:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:
+    0 0 40px rgba(139,92,246,.45);
+}
+
+.primary-btn,
+.secondary-btn,
+.node{
+
+    transition:all .3s ease;
+}
+
+/* ===========================
+   FLOAT ANIMATION
+=========================== */
+
+.network{
+
+    animation:networkFloat 5s ease-in-out infinite;
+}
+
+@keyframes networkFloat{
+
+    0%{
+
+        transform:translateY(0px);
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+    }
+
+    100%{
+
+        transform:translateY(0px);
+    }
+
+}
+
+/* ===========================
+   ETHEREUM PULSE
+=========================== */
+
+.center-node{
+
+    animation:ethPulse 3s infinite;
+}
+
+@keyframes ethPulse{
+
+    0%{
+
+        box-shadow:
+        0 0 18px rgba(139,92,246,.2);
+    }
+
+    50%{
+
+        box-shadow:
+        0 0 45px rgba(139,92,246,.55);
+    }
+
+    100%{
+
+        box-shadow:
+        0 0 18px rgba(139,92,246,.2);
+    }
+
+}
+
+/* ===========================
+   NODE FLOATING
+=========================== */
+
+.node{
+
+    animation:nodeFloat 4s ease-in-out infinite;
+}
+
+.node:nth-child(odd){
+
+    animation-delay:.5s;
+}
+
+.node:nth-child(even){
+
+    animation-delay:1.2s;
+}
+
+@keyframes nodeFloat{
+
+    0%{
+
+        transform:translate(-50%,-50%);
+    }
+
+    50%{
+
+        transform:translate(-50%,-56%);
+    }
+
+    100%{
+
+        transform:translate(-50%,-50%);
+    }
+
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+
+    background:#09090B;
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#8b5cf6;
+
+    border-radius:10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#7c3aed;
+}
